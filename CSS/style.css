@@ -171,3 +171,64 @@ button{
 #upcoming-goals{
     color: var(--text-secondary);
 }
+
+#goal-modal{
+    width: min(480px, 92%);
+    max-height: 90vh;
+    margin: auto;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+}
+#goal-modal::backdrop{
+    background: rgba(0, 0, 0,0.5);
+    backdrop-filter: blur(3px);
+}
+.modal-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+#close-modal{
+    background: transparent;
+    border: none;
+    font-size: 26px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+.form-group label{
+    font-size: 14px;
+    font-weight: 600;
+}
+.form-group input,
+.form-group textarea,
+.form-group select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font: inherit;
+}
+#cancel-btn,
+.primary-btn{
+    padding: 11px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+#cancel-btn{
+    background: var(--surface);
+}
+.primary-btn{
+    background: var(--primary);
+    color: white;
+}
+.primary-btn:hover{
+    background:var(--hover);
+}
