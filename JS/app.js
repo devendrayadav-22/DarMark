@@ -1,3 +1,5 @@
+import { createGoal } from "./goals.js";
+
 const goalModal = document.querySelector("#goal-modal");
 
 const addGoalBtn = document.querySelector("#add-goal-btn");
@@ -19,5 +21,17 @@ cancelBtn.addEventListener("click", () => {
 goalForm.addEventListener("submit", (e) => {
     e.preventDefault();
     const formData = new FormData(goalForm);
-    console.log(Object.fromEntries(formData));
+    const data = Object.fromEntries(formData);
+    
+    try {
+        createGoal(data);
+
+        goalForm.reset();
+        goalModal.close();
+
+        console.log("Gaol saved successfully.");
+        
+    } catch (error) {
+        alert(error.message);
+    }
 });
