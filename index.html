@@ -65,5 +65,40 @@
             </div>
         </section>
     </main>
+    <dialog id="goal-modal">
+        <form id="goal-form">
+            <div class="modal-header">
+                <h2>Create New Goal</h2>
+                <button id="close-modal" type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="form-group">
+                <label for="goal-name">Gaol Name</label>
+                <input type="text" id="goal-name" name="goalName" placeholder="Enter goal name" required>
+            </div>
+            <div class="form-group">
+                <label for="goal-description">Description</label>
+                <textarea name="goalDescription" id="goal-secription" rows="3" placeholder="Describe your goal"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="goal-type">Goal Type</label>
+                <select id="gola-type" name="goalType" required>
+
+                    <option value="dialy">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="month">Monthly</option>
+                    <option value="yearly">Yearly</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="goal-deadline">Deadline</label>
+                <input type="datetime-local" id="goal-deadline" name="goalDeadline" required>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="cancel-btn">Cancel</button>
+                <button type="submit" class="primary-btn">Create Goal</button>
+            </div>
+        </form>
+    </dialog>
+    <script src="JS/app.js"></script>
 </body>
 </html>
