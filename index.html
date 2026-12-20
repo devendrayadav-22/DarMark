@@ -4,18 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DayMark - Mark your day and manage your goal</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
     <aside class="sidebar">
         <div class="brand">
-            <img src="assets/light-logo.svg" alt="logo" width="40">
+            <img src="assets/dar-logo.svg" alt="logo" width="40">
             <span>DayMark</span>
         </div>
         <nav class="navigation" aria-label="Main navigation">
-            <button class="nav-item ">Dashboard</button>
-            <button class="nav-item">My Goals</button>
-            <button class="nav-item">Calendar</button>
-            <button class="nav-item">Settings</button>
+            <button class="nav-item active" data-view="dashboard">Dashboard</button>
+            <button class="nav-item" data-view="goals">My Goals</button>
+            <button class="nav-item" data-view="calender">Calendar</button>
+            <button class="nav-item" data-view="settings">Settings</button>
         </nav>
     </aside>
     <main class="main-content">
@@ -24,7 +25,44 @@
             <button id="add-goal-btn">+ New Goal</button>
         </header>
         <section id="dashboard">
+            <div class="goal-filters">
+                <button class="filter-btn active" data-type="daily">Daily</button>
+                <button class="filter-btn" data-type="weekly">Weekly</button>
+                <button  class="filter-btn" data-type="monthly">Monthly</button>
+                <button class="filter-btn" data-type="yearly">Yearly</button>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Goals</h3>
+                    <p id="total-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completed-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pending-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Overdue</h3>
+                    <p id="overdue-count">0</p>
+                </div>
+            </div>
+            <div class="progress-card">
+                <h2>Overall Progress</h2>
+                <p id="progress-percentage">0%</p>
 
+                <div class="progress-track">
+                    <div id="progress-fill"></div>
+                </div>
+            </div>
+            <div class="upcoming-card">
+                <h2>Upcoming Goals</h2>
+                <div id="upcoming-goals">
+                    <p>No upcoming goals.</p>
+                </div>
+            </div>
         </section>
     </main>
 </body>
